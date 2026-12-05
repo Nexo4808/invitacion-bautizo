@@ -1,6 +1,6 @@
 /* PERSONALIZA LOS DATOS DEL EVENTO AQUÍ. WhatsApp va en formato internacional, solo dígitos. */
 const EVENT = {
-  babyNames: ['Diego Alessandro', 'Gael Emiliano'],
+  babyNames: ['Diego Alessandro 3 años', 'Gael Emiliano 1 año'],
   date: '2026-12-27', // Formato AAAA-MM-DD para el contador y la fecha visible.
   countdownTime: '12:00', // Hora local de inicio del evento, formato HH:MM.
   ceremony: {
