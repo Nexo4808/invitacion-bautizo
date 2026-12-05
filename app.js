@@ -24,7 +24,7 @@ const EVENT = {
     godfather: 'Nombre del padrino',
     godmother: 'Lic. Nuvia Irene Hernández Muñoz'
   },
-  family: 'La familia Muños Mendoza'
+  family: 'La familia Lorenzana Muñoz'
 };
 
 const setText = (id, value) => {
