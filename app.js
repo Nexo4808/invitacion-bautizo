@@ -2,7 +2,7 @@
 const EVENT = {
   babyNames: ['Diego Alessandro 3 años', 'Gael Emiliano 1 año'],
   date: '2026-12-27', // Formato AAAA-MM-DD para el contador y la fecha visible.
-  countdownTime: '12:00', // Hora local de inicio del evento, formato HH:MM.
+  countdownTime: '12:30', // Hora local de inicio del evento, formato HH:MM.
   ceremony: {
     time: '12:30 pm',
     venue: 'Iglesia Santo Domingo de Guzmán',
